@@ -1,0 +1,4 @@
+{
+  "name": "OMR Sheet Checker",
+  "description": "An application for school teachers to check OMR sheets, providing marks and exporting results to an Excel file using the Gemini API."
+}
